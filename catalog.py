@@ -65,7 +65,7 @@ class CatalogHandler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Cache-Control", "no-store")
-        self.send_header("X-Demo-Revision", "catalog-20261228-a3")
+        self.send_header("X-Demo-Revision", "catalog-20261228-a4")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
         if self.command == "GET":
